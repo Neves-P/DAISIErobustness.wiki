@@ -88,7 +88,6 @@ The following results are used to determine the error between models:
 * The difference at the end of the simulation of the number of species, endemic and nonendemic species.
 
 These metrics are then aggregated between all replicates of a given parameter space in the following way:
-* The Kolmogorov-Smirnov distance between all nLTTs
 * Mean and standard deviation in the difference of all nLTTs
 * Mean and standard deviation of number of species, endemics and nonendemics
 
