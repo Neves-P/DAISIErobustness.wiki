@@ -79,7 +79,7 @@ If `save_output = FALSE`, then the objects will be returned by the function, all
 ## Appendices
 
 ### Parameters
-The parameter currently implemented can be found [here](https://github.com/Neves-P/DAISIErobustness/tree/master/data). New parameter sets can be generated using this [this](https://github.com/Neves-P/DAISIErobustness/blob/master/scripts/scripts/generate_param_space.R) helpful script.
+The parameter currently implemented can be found [here](https://github.com/Neves-P/DAISIErobustness/tree/master/data). New parameter sets can be generated using [this](https://github.com/Neves-P/DAISIErobustness/blob/master/scripts/generate_param_space.R) helpful script.
 
 ### Error metrics
 
