@@ -16,16 +16,17 @@ Furthermore, DAISIE includes simulation code allowing for the simulation of data
 ## DAISIErobustness pipeline
 DAISIErobustness consists of a pipeline designed to measure the error one creates when extending the standard DAISIE model with new features. Examples of such new additions include the modelling of island ontogeny, as per the General Dynamic Model<sup>3</sup>, sea level changes<sup>4</sup>, and continental scenarios. The error measure is obtained by simulating and comparing DAISIE data using simulation code that builds upon the existing DAISIE simulations by including geodynamic processes.
 
-![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/pipeline.png) 
+
 ### Pipeline steps
-1. In its current implementation, DAISIErobustness begins by simulating data using a new model (in this case, a geodyanamical or trait dependent model) (Fig. 1.1). Alternatively, the pipeline could run with a set of previously generated data, yet some minor coding adaptations are required on the current version to enable this feature. This would allow the focal model and data to be generated externally, even outside of an R environment. Ideally, one would generate many replicates per set of generating parameters. This pipeline supports a **minimum** of 2 replicates per generating parameter set, but simulating 1000 replicates is recommended.
-Note that one can select from a number of implemented geodynamics simulations. See Appendices for more information.
-2. Data is formatted to the DAISIE format, which requires reconstructed phylogenetic information (_sensu_ Nee et al. 1994), under the form of branching times. For an example of acceptable DAISIE output, please see the output of the function `run_robustness()` with the argument `pipeline = novel_sim` in DAISIErobustness or `DAISIE_sim()` in the DAISIE package.
-3. The DAISIE likelihood inference routine is applied to the previously generated or supplied data (Fig 1.2). This results in a set of likelihood estimated parameters and log-likelihood for each of the replicates generated in steps 1-2. Note that this estimation procedure is entirely blind to whichever new processes were introduced to generate the initial data.
-4. A new set of simulations is ran. The generating parameters of these simulations are the estimates obtained in step 4, and one replicate is simulated per set of generating parameters. These simulations **do not** include any of the realistic features that characterize the simulations in step 1, but instead are a set standard oceanic DAISIE simulations and follow the same model as the inference procedure. At this stage, the error, _E_ (dashed line in Fig. 1), introduced by using an estimation model (step 4) that does not match the generating model (step 1) can be computed. This error is obtained by comparing the generating data (Fig 1.1) with the data obtained in step 4. See Appendices for description of error metrics computed.
-5. As in step 3, each resulting simulation is taken only as a reconstructed phylogeny (more precisely, as branching times and endemic status through time).
-6. Similarly to step 3, likelihood estimation is performed in each simulation resulting from step 5.
-7. As in step 4, each obtained set of parameter estimates is used to simulate a standard, oceanic DAISIE data set. The pairwise baseline error, _E<sub>0</sub>_, (dashed line in Figure 1) is computed between the simulations obtained in steps 4 and 7. The baseline error corresponds to the error inherent in the parameter estimation procedure, and the stochasticity of the simulations. The same metrics as in step 4 are obtained, see Appendices for more information.
+![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/pipeline.png) 
+Schematic representation of the robustness pipeline. 
+1. Island phylogenetic data is produced by a geodynamic simulation. 
+2. Reconstructed phylogenetic data is produced by pruning (removing) all extinct lineages. 
+3. DAISIE maximum likelihood estimation (MLE) of parameters, which assumes no geodynamics, is applied to data from step 2. 
+4. A constant-area oceanic simulation (i.e. the original DAISIE method) is run with the parameters estimates from step 3 as generating parameters.
+5. Phylogenies are pruned to reconstructed trees. 
+6. The DAISIE MLE is applied to data from step 5. 
+7. A constant-area oceanic simulation is run with parameter estimates from step 6 as generating parameters. The inference error made on data from a geodynamic simulation (E, step 3) is compared with the baseline error (E<sub>0</sub>, step 6). The error E is calculated by comparing the geodynamic simulations with the first set of constant-area oceanic simulations for five metrics (dashed line). The baseline error E<sub>0</sub> is obtained by comparing two oceanic simulations using the same five metrics (dashed line). The error made when inferring from geodynamic data but assuming the constant-area oceanic model in inference is the proportion of errors (E) that exceed the 95th percentile of the baseline errors (E<sub>0</sub>).
 
 ## Example of a local run
 The already available models can easily be run by calling the main function `run_robustness()`.  The parameter space and models this function can accept are stored in the [data](https://github.com/Neves-P/DAISIErobustness/tree/master/data) folder, and were generated by running the [`generate_param_space.R`](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/scripts/generate_param_space.R) script. The available parameter spaces are:
@@ -35,7 +36,7 @@ The already available models can easily be run by calling the main function `run
 * Oceanic ontogeny: `oceanic_ontogeny`
 * Oceanic ontogeny with sea-level changes: `oceanic_ontogeny_sea_level`
 * Oceanic with sea-level changes: `oceanic_sea_level`
-* Trait dependcy:  `trait`
+* Trait dependency:  `trait`
 
 The codes in mono-spaced font serve as arguments for the `run_robustness()` function. Then, the corresponding csv parameter space is read from the GitHub repository to the function scope, so that the pipeline can begin.
 
