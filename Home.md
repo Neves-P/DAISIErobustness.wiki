@@ -16,7 +16,7 @@ Furthermore, DAISIE includes simulation code allowing for the simulation of data
 ## DAISIErobustness pipeline
 DAISIErobustness consists of a pipeline designed to measure the error one creates when extending the standard DAISIE model with new features. Examples of such new additions include the modelling of island ontogeny, as per the General Dynamic Model<sup>3</sup>, sea level changes<sup>4</sup>, and non-oceanic scenarios. The error measure is obtained by simulating and comparing DAISIE data using simulation code that builds upon the existing DAISIE simulations by including geodynamic processes.
 
-![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/figure_1.png) 
+![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/pipeline.png) 
 ### Pipeline steps
 1. In its current implementation, DAISIErobustness begins by simulating data using a new model (in this case, a geodyanamical or trait dependent model) (Fig. 1.1). Alternatively, the pipeline could run with a set of previously generated data, yet some minor coding adaptations are required on the current version to enable this feature. This would allow the focal model and data to be generated externally, even outside of an R environment. Ideally, one would generate many replicates per set of generating parameters. This pipeline supports a **minimum** of 2 replicates per generating parameter set, but simulating 1000 replicates is recommended.
 Note that one can select from a number of implemented geodynamics simulations. See Appendices for more information.
