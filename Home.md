@@ -1,4 +1,7 @@
+Welcome to the DAISIErobustness wiki. Here you will find a description of the DAISIErobustness project, technical details related to its implementation as an `R` package and instructions on how to use the package and replicate studies that use it (currently under journal review).
+
 # DAISIErobustness
+
 `DAISIErobustness` is an `R` package for testing of the robustness of the island biogeography model "[DAISIE](https://github.com/rsetienne/DAISIE)" (_Dynamical Assembly of Island biota by Speciation, Immigration and Extinction_) to more complex and potentially more realistic evolutionary models. Different measures of error of number of species, endemics, non-endemics and evolutionary trajectories are used to determine whether the alternative models can influence the inference capabilities of the current DAISIE model.
 
 
