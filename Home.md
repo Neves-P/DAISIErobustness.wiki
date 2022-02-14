@@ -1,10 +1,12 @@
-Welcome to the DAISIErobustness wiki. Here you will find a description of the DAISIErobustness project, technical details related to its implementation as an `R` package and instructions on how to use the package and replicate studies that use it (currently under journal review).
+Welcome to the DAISIErobustness wiki. Here you will find a description of the DAISIErobustness project, technical details related to its implementation as an `R` package and instructions on how to use the package and replicate studies that use it (currently under review).
 
+A short description of DAISIErobustness and DAISIE can be found on this page. For details on:
+Using the `R` package see here, for technical details of the implementation see here, and for
 # What is DAISIErobustness?
 
 `DAISIErobustness` is an `R` package for testing of the robustness of the island biogeography model "[DAISIE](https://github.com/rsetienne/DAISIE)" (_Dynamical Assembly of Island biota by Speciation, Immigration and Extinction_) to more complex and potentially more realistic evolutionary models. Different measures of error of number of species, endemics, non-endemics and evolutionary trajectories are used to determine whether the alternative models can influence the inference capabilities of the current DAISIE model.
 
-As an `R` package, it implements a pipeline, all the necessary code to implement the pi
+The `R` package contains all the necessary code to run the pipeline
 
 
 ## What is DAISIE?
