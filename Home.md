@@ -12,15 +12,7 @@ Follow the links on the sidebar or below to reach the sections on details about:
 
 This is achieved via a pipeline which comprises the main functionality of the `DAISIERobustness` `R` package, containing all the necessary code to run it.
 
-The DAISIErobustness project and package are the method used by the following publications:
-
-The robustness of a simple dynamic model of island biodiversity to geological and eustatic change
-Pedro Santos Neves, Joshua W. Lambert, Luis Valente, Rampal S. Etienne
-bioRxiv 2021.07.26.453064; doi: https://doi.org/10.1101/2021.07.26.453064 
-
-A simple island biodiversity model is robust to trait dependence in diversification and colonization rates
-Shu Xie, Luis Valente, Rampal S. Etienne
-bioRxiv 2022.01.01.474685; doi: https://doi.org/10.1101/2022.01.01.474685 
+The DAISIErobustness project and package have been used to study the robustness regarding the influnece of geodynamics and traits o
 
 ## What is DAISIE?
 DAISIE is an evolutionary island biogeography model that allows for the estimation of diversification rates and other relevant diversification parameters on islands using phylogenetic data. These are:
@@ -49,10 +41,15 @@ Schematic representation of the robustness pipeline.
 7. A constant-area oceanic simulation is run with parameter estimates from step 6 as generating parameters. The inference error made on data from a geodynamic simulation (E, step 3) is compared with the baseline error (E<sub>0</sub>, step 6). The error E is calculated by comparing the geodynamic simulations with the first set of constant-area oceanic simulations for five metrics (dashed line). The baseline error E<sub>0</sub> is obtained by comparing two oceanic simulations using the same five metrics (dashed line). The error made when inferring from geodynamic data but assuming the constant-area oceanic model in inference is the proportion of errors (E) that exceed the 95th percentile of the baseline errors (E<sub>0</sub>).
 
 # References
-<sup>1</sup>Valente, Luis M., Albert B. Phillimore, and Rampal S. Etienne. "Equilibrium and non‐equilibrium dynamics simultaneously operate in the Galápagos islands." _Ecology letters_ 18.8 (2015): 844-852.
+<sup>1</sup>Santos Neves, Pedro, Joshua W. Lambert, Luis Valente, and Rampal S. Etienne. "The robustness of a simple dynamic model of island biodiversity to geological and eustatic change" bioRxiv 2021.07.26.453064 (2021)
 
-<sup>2</sup>Valente, Luis, Albert B. Phillimore, and Rampal S. Etienne. "Using molecular phylogenies in island biogeography: it’s about time." _Ecography_ 182 (2018): 820.
+<sup>2</sup>A simple island biodiversity model is robust to trait dependence in diversification and colonization rates
+Xie, Shu, Luis Valente, Rampal S. Etienne bioRxiv 2022.01.01.474685 (2022)
 
-<sup>3</sup>Whittaker, Robert J., Kostas A. Triantis, and Richard J. Ladle. "A general dynamic theory of oceanic island biogeography." _Journal of Biogeography_ 35.6 (2008): 977-994.
+<sup>3</sup>Valente, Luis M., Albert B. Phillimore, and Rampal S. Etienne. "Equilibrium and non‐equilibrium dynamics simultaneously operate in the Galápagos islands." _Ecology letters_ 18.8 (2015): 844-852.
 
-<sup>4</sup>Fernández‐Palacios, José María, et al. "Towards a glacial‐sensitive model of island biogeography." _Global Ecology and Biogeography_ 25.7 (2016): 817-830.
+<sup>4</sup>Valente, Luis, Albert B. Phillimore, and Rampal S. Etienne. "Using molecular phylogenies in island biogeography: it’s about time." _Ecography_ 182 (2018): 820.
+
+<sup>5</sup>Whittaker, Robert J., Kostas A. Triantis, and Richard J. Ladle. "A general dynamic theory of oceanic island biogeography." _Journal of Biogeography_ 35.6 (2008): 977-994.
+
+<sup>6</sup>Fernández‐Palacios, José María, et al. "Towards a glacial‐sensitive model of island biogeography." _Global Ecology and Biogeography_ 25.7 (2016): 817-830.
