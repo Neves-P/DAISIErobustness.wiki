@@ -1,4 +1,12 @@
-# `R` package
+# Installing the `R` package
+`DAISIErobustness` and all the packages it depends on can be easily installed from GitHub by making use of the [`remotes`](https://cran.r-project.org/package=remotes) package which is itself available on CRAN. To install `DAISIErobustness` run the following code in your `R` console:
+
+``` r
+if (isFALSE("remotes" %in% rownames(installed.packages()))) {
+  install.packages("remotes")
+}
+remotes::install_github("Neves-P/DAISIErobustness")
+```
 
 # DAISIErobustness pipeline
 DAISIErobustness main feature consists of a pipeline designed to measure the error one creates when extending the standard DAISIE model with new features. Examples of such new additions include the modelling of island ontogeny, as per the General Dynamic Model<sup>3</sup>, sea level changes<sup>4</sup>, and continental scenarios. The error measure is obtained by simulating and comparing DAISIE data using simulation code that builds upon the existing DAISIE simulations by including geodynamic processes.
