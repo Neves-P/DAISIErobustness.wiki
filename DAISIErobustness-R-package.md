@@ -1,3 +1,14 @@
+Conducts a robustness test of the island biogeography DAISIE model to the effects of geodynamics or trait dependency. Tests processes such as island ontogeny, sea-level change and land-bridge dynamics. Contains acessory code for easy use with the University of Groningen Peregrine HPCC.
+
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+![GitHub R package version](https://img.shields.io/github/r-package/v/Neves-P/DAISIErobustness)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3897237.svg)](https://doi.org/10.5281/zenodo.3897237)
+
+Branch|[![GitHub Actions logo](https://github.com/Neves-P/DAISIErobustness/blob/master/pics/github_actions_logo.png)](https://github.com/features/actions)|[![Codecov logo](https://github.com/Neves-P/DAISIErobustness/blob/master/pics/Codecov.png)](https://www.codecov.io)
+--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+`master`|[![R build status](https://github.com/Neves-P/DAISIErobustness/workflows/R-CMD-check/badge.svg?branch=master)](https://github.com/Neves-P/DAISIErobustness/actions)|[![codecov.io](https://codecov.io/github/Neves-P/DAISIErobustness/coverage.svg?branch=master)](https://codecov.io/github/Neves-P/DAISIErobustness/branch/master)
+`develop`|[![R build status](https://github.com/Neves-P/DAISIErobustness/workflows/R-CMD-check/badge.svg?branch=develop)](https://github.com/Neves-P/DAISIErobustness/actions)|[![codecov.io](https://codecov.io/github/Neves-P/DAISIErobustness/coverage.svg?branch=develop)](https://codecov.io/github/Neves-P/DAISIErobustness/branch/develop)
+
 # Installing the `R` package
 `DAISIErobustness` and all the packages it depends on can be easily installed from GitHub by making use of the [`remotes`](https://cran.r-project.org/package=remotes) package which is itself available on CRAN. To install `DAISIErobustness` run the following code in your `R` console:
 
