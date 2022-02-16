@@ -43,10 +43,13 @@ Firstly, one must decide which of the several novel models which fall into two b
 | Geodynamics | `oceanic_ontogeny_sea_level_iw` |
 | Geodynamics | `oceanic_ontogeny_sea_level_di` |
 
-The codes in mono-spaced font are the available options for the `param_space_name` argument of the `run_robustness()` function. These are also available as non-exported data objects (of type `data.frame`) inside `DAISIErobustness`, and can be accessed thusly: 
+The codes in mono-spaced font are the available options for the `param_space_name` argument of the `run_robustness()` function. While it is not necessary, a user can inspect these parameter spaces as they are available as non-exported data objects (of type `data.frame`) inside `DAISIErobustness`, and can be accessed thusly: 
 ``` r
 continental_di_param_space <- DAISIErobustness::load_param_space(param_space_name = "continental_di")
+View(continental_di_param_space)
 ```
+
+The suffixes `*_cs`, `*_iw`, and `*_di` refer indicate if a given parameter space implements Clade-Specific (cs), or Island-Wide (iw) diversity dependence, or assumes Diversity Independence (di). Please refer to the `DAISIE` package documentation or to the accompanying publication<sup>1</sup> for a longer explanation of these concepts.
 
 ## Example pipeline for oceanic ontogeny 
 ```r
