@@ -12,6 +12,16 @@ Follow the links on the sidebar or below to reach the sections on details about:
 
 This is achieved via a pipeline which comprises the main functionality of the `DAISIERobustness` `R` package, containing all the necessary code to run it.
 
+The DAISIErobustness project and package are the method used by the following publications:
+
+The robustness of a simple dynamic model of island biodiversity to geological and eustatic change
+Pedro Santos Neves, Joshua W. Lambert, Luis Valente, Rampal S. Etienne
+bioRxiv 2021.07.26.453064; doi: https://doi.org/10.1101/2021.07.26.453064 
+
+A simple island biodiversity model is robust to trait dependence in diversification and colonization rates
+Shu Xie, Luis Valente, Rampal S. Etienne
+bioRxiv 2022.01.01.474685; doi: https://doi.org/10.1101/2022.01.01.474685 
+
 ## What is DAISIE?
 DAISIE is an evolutionary island biogeography model that allows for the estimation of diversification rates and other relevant diversification parameters on islands using phylogenetic data. These are:
 * Cladogenesis rate
