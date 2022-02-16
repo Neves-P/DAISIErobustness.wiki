@@ -2,7 +2,7 @@ Welcome to the DAISIErobustness wiki. Here you will find a description of the DA
 
 A short description of DAISIErobustness and DAISIE can be found on this page. 
 Follow the links on the sidebar or below to reach the sections on details about:
-* [Using and setting up the `R` package](https://github.com/Neves-P/DAISIErobustness/wiki/DAISIErobustness-package)
+* [Using and setting up the `R` package](https://github.com/Neves-P/DAISIErobustness/wiki/DAISIErobustness-R-package)
 * Technical details of the package implementation
 * Using the package on a HPCC (such as the University of Groningen Peregrine HPCC)
 
