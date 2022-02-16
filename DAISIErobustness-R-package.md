@@ -65,8 +65,5 @@ Given the stochastic nature of the simulation models, and that given the very na
 The code used to generate the figures found in the REFREFREF paper can be found in the ´/scripts/plots/´ directory. Functions that generate the figures are found within the `/functions/` sub-directory, while the scripts that load, plot and save the files are found in the root of the `/plots/` directory. How to load files, and download files.
 
 # References
-<sup>3</sup>Whittaker, Robert J., Kostas A. Triantis, and Richard J. Ladle. "A general dynamic theory of oceanic island biogeography." _Journal of Biogeography_ 35.6 (2008): 977-994.
-
-<sup>4</sup>Fernández‐Palacios, José María, et al. "Towards a glacial‐sensitive model of island biogeography." _Global Ecology and Biogeography_ 25.7 (2016): 817-830.
 
 <sup>5</sup>Janzen, Thijs, Sebastian Höhna, and Rampal S. Etienne. "Approximate Bayesian Computation of diversification rates from molecular phylogenies: introducing a new efficient summary statistic, the nLTT." _Methods in Ecology and Evolution_ 6.5 (2015): 566-575.
