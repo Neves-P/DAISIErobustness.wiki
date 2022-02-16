@@ -25,10 +25,9 @@ The performance of DAISIE inference given the amount and quality of data has bee
 
 Furthermore, DAISIE includes simulation code allowing for the simulation of data following the above mentioned parameters.
 
-# DAISIErobustness pipeline
+## Pipeline
 DAISIErobustness main feature consists of a pipeline designed to measure the error one creates when extending the standard DAISIE model with new features. Examples of such new additions include the modelling of island ontogeny, as per the General Dynamic Model<sup>3</sup>, sea level changes<sup>4</sup>, and continental scenarios. The error measure is obtained by simulating and comparing DAISIE data using simulation code that builds upon the existing DAISIE simulations by including geodynamic processes.
 
-## Pipeline
 ![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/pipeline.png) 
 Schematic representation of the robustness pipeline. 
 1. Island phylogenetic data is produced by a geodynamic simulation. 
