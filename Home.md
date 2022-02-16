@@ -10,8 +10,7 @@ Follow the links on the sidebar or below to reach the sections on details about:
 
 `DAISIErobustness` is an `R` package for testing of the robustness of the island biogeography model "[DAISIE](https://github.com/rsetienne/DAISIE)" (_Dynamical Assembly of Island biota by Speciation, Immigration and Extinction_) to more complex and potentially more realistic evolutionary models. Different measures of error of number of species, endemics, non-endemics and evolutionary trajectories are used to determine whether the alternative models can influence the inference capabilities of the current DAISIE model.
 
-The `R` package contains all the necessary code to run the pipeline
-
+The `R` package contains all the necessary code to run the pipeline.
 
 ## What is DAISIE?
 DAISIE is an evolutionary island biogeography model that allows for the estimation of diversification rates and other relevant diversification parameters on islands using phylogenetic data. These are:
@@ -25,6 +24,20 @@ The estimation of such parameters is achieved using Maximum-Likelihood optimizat
 The performance of DAISIE inference given the amount and quality of data has been studied as well. It was shown to perform well, particularly when phylogenetic data is available<sup>2</sup>.
 
 Furthermore, DAISIE includes simulation code allowing for the simulation of data following the above mentioned parameters.
+
+# DAISIErobustness pipeline
+DAISIErobustness main feature consists of a pipeline designed to measure the error one creates when extending the standard DAISIE model with new features. Examples of such new additions include the modelling of island ontogeny, as per the General Dynamic Model<sup>3</sup>, sea level changes<sup>4</sup>, and continental scenarios. The error measure is obtained by simulating and comparing DAISIE data using simulation code that builds upon the existing DAISIE simulations by including geodynamic processes.
+
+## Pipeline
+![Figure 1 - The DAISIErobustness pipeline](https://raw.githubusercontent.com/Neves-P/DAISIErobustness/master/pics/pipeline.png) 
+Schematic representation of the robustness pipeline. 
+1. Island phylogenetic data is produced by a geodynamic simulation. 
+2. Reconstructed phylogenetic data is produced by pruning (removing) all extinct lineages. 
+3. DAISIE maximum likelihood estimation (MLE) of parameters, which assumes no geodynamics, is applied to data from step 2. 
+4. A constant-area oceanic simulation (i.e. the original DAISIE method) is run with the parameters estimates from step 3 as generating parameters.
+5. Phylogenies are pruned to reconstructed trees. 
+6. The DAISIE MLE is applied to data from step 5. 
+7. A constant-area oceanic simulation is run with parameter estimates from step 6 as generating parameters. The inference error made on data from a geodynamic simulation (E, step 3) is compared with the baseline error (E<sub>0</sub>, step 6). The error E is calculated by comparing the geodynamic simulations with the first set of constant-area oceanic simulations for five metrics (dashed line). The baseline error E<sub>0</sub> is obtained by comparing two oceanic simulations using the same five metrics (dashed line). The error made when inferring from geodynamic data but assuming the constant-area oceanic model in inference is the proportion of errors (E) that exceed the 95th percentile of the baseline errors (E<sub>0</sub>).
 
 # References
 <sup>1</sup>Valente, Luis M., Albert B. Phillimore, and Rampal S. Etienne. "Equilibrium and non‐equilibrium dynamics simultaneously operate in the Galápagos islands." _Ecology letters_ 18.8 (2015): 844-852.
