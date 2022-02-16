@@ -1,6 +1,6 @@
 Welcome to the DAISIErobustness wiki. Here you will find a description of the DAISIErobustness project, technical details related to its implementation as an `R` package and instructions on how to use the package and replicate studies that use it (currently under review).
 
-A short description of DAISIErobustness and DAISIE can be found on this page. 
+A short description of DAISIErobustness, its pipeline, and the broader DAISIE model can be found on this page. 
 Follow the links on the sidebar or below to reach the sections on details about:
 * [Using and setting up the `R` package](https://github.com/Neves-P/DAISIErobustness/wiki/DAISIErobustness-R-package)
 * Technical details of the package implementation
