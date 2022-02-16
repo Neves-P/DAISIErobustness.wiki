@@ -42,3 +42,7 @@ Schematic representation of the robustness pipeline.
 <sup>1</sup>Valente, Luis M., Albert B. Phillimore, and Rampal S. Etienne. "Equilibrium and non‐equilibrium dynamics simultaneously operate in the Galápagos islands." _Ecology letters_ 18.8 (2015): 844-852.
 
 <sup>2</sup>Valente, Luis, Albert B. Phillimore, and Rampal S. Etienne. "Using molecular phylogenies in island biogeography: it’s about time." _Ecography_ 182 (2018): 820.
+
+<sup>3</sup>Whittaker, Robert J., Kostas A. Triantis, and Richard J. Ladle. "A general dynamic theory of oceanic island biogeography." _Journal of Biogeography_ 35.6 (2008): 977-994.
+
+<sup>4</sup>Fernández‐Palacios, José María, et al. "Towards a glacial‐sensitive model of island biogeography." _Global Ecology and Biogeography_ 25.7 (2016): 817-830.
