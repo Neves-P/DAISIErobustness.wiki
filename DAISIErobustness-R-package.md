@@ -67,7 +67,7 @@ oceanic_ontogeny_cs_param_set_1 <- DAISIErobustness::extract_param_set(
 
 The suffixes `*_cs`, `*_iw`, and `*_di` refer indicate if a given parameter space implements Clade-Specific (cs), or Island-Wide (iw) diversity dependence, or assumes Diversity Independence (di). Please refer to the `DAISIE` package documentation or to the accompanying publication<sup>1</sup> for a longer explanation of these concepts.
 
-## Example run with the novel model being oceanic ontogeny clade specific, parameter set 1:
+## Example run
 ```r
 run_robustness(
   param_space_name = "continental_cs",
