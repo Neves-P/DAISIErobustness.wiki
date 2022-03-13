@@ -3,7 +3,7 @@ Welcome to the DAISIErobustness wiki. Here you will find a description of the DA
 A short description of DAISIErobustness, its pipeline, and the broader DAISIE model can be found on this page. 
 Follow the links on the sidebar or below to reach the sections on details about:
 * [Using and setting up the `R` package](https://github.com/Neves-P/DAISIErobustness/wiki/DAISIErobustness-R-package)
-* Technical details of the package implementation
+* [Technical details of the package implementation](https://github.com/Neves-P/DAISIErobustness/wiki/Technical-details)
 * Using the package on a HPCC (such as the [University of Groningen Peregrine HPCC](https://www.rug.nl/society-business/centre-for-information-technology/research/services/hpc/facilities/peregrine-hpc-cluster?lang=en))
 
 # What is DAISIErobustness?
