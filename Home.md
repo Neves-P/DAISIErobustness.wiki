@@ -12,7 +12,7 @@ Follow the links on the sidebar or below to reach the sections on details about:
 
 This is achieved via a pipeline which comprises the main functionality of the `DAISIERobustness` `R` package, containing all the necessary code to run it.
 
-The DAISIErobustness project and package have been used to study the robustness regarding the influnece of geodynamics and traits o
+The DAISIErobustness project and package have been used to study the robustness of the DAISIE model to deviations from standard assumptions due to the influnece of geodynamics and traits on island biodiversity.
 
 ## What is DAISIE?
 DAISIE is an evolutionary island biogeography model that allows for the estimation of diversification rates and other relevant diversification parameters on islands using phylogenetic data. These are:
