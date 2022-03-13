@@ -47,7 +47,9 @@ Firstly, one must decide which of the several novel models which fall into two b
 
 The codes in mono-spaced font are the available options for the `param_space_name` argument of the `run_robustness()` function. Each of these refers to a specific parameter space. While it is not necessary, a user can inspect these parameter spaces since they are available as non-exported data objects (of type `data.frame`) inside `DAISIErobustness`, and can be accessed thusly: 
 ``` r
-oceanic_ontogeny_cs_param_space <- DAISIErobustness::load_param_space(param_space_name = "oceanic_ontogeny_cs")
+oceanic_ontogeny_cs_param_space <- DAISIErobustness::load_param_space(
+  param_space_name = "oceanic_ontogeny_cs"
+)
 View(oceanic_ontogeny_cs_param_space)
 ```
 
