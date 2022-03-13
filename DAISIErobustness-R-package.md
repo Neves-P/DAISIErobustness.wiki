@@ -7,10 +7,10 @@ Branch|[![GitHub Actions logo](https://github.com/Neves-P/DAISIErobustness/blob/
 `master`|[![R build status](https://github.com/Neves-P/DAISIErobustness/workflows/R-CMD-check/badge.svg?branch=master)](https://github.com/Neves-P/DAISIErobustness/actions)|[![codecov.io](https://codecov.io/github/Neves-P/DAISIErobustness/coverage.svg?branch=master)](https://codecov.io/github/Neves-P/DAISIErobustness/branch/master)
 `develop`|[![R build status](https://github.com/Neves-P/DAISIErobustness/workflows/R-CMD-check/badge.svg?branch=develop)](https://github.com/Neves-P/DAISIErobustness/actions)|[![codecov.io](https://codecov.io/github/Neves-P/DAISIErobustness/coverage.svg?branch=develop)](https://codecov.io/github/Neves-P/DAISIErobustness/branch/develop)
 
-Conducts a robustness test of the island biogeography DAISIE model to the effects of geodynamics or trait dependency. Tests processes such as island ontogeny, sea-level change and land-bridge dynamics. Contains acessory code for easy use with the University of Groningen Peregrine HPCC.
+`DAISIErobustness` Conducts a robustness test of the island biogeography DAISIE model to the effects of geodynamics or trait dependency. Tests processes such as island ontogeny, sea-level change and land-bridge dynamics. Contains acessory code for easy use with the University of Groningen Peregrine HPCC.
 
 # Installing the `R` package
-`DAISIErobustness` and all the packages it depends on can be easily installed from GitHub by making use of the [`remotes`](https://cran.r-project.org/package=remotes) package which is itself available on CRAN. To install `DAISIErobustness` run the following code in your `R` console:
+`DAISIErobustness` and all the packages it depends on can be easily installed from GitHub by making use of the [`remotes`](https://cran.r-project.org/package=remotes) package which is itself available on CRAN. To install the most up-to-date stable state of `DAISIErobustness` run the following code in your `R` console:
 
 ``` r
 if (isFALSE("remotes" %in% rownames(installed.packages()))) {
@@ -19,9 +19,11 @@ if (isFALSE("remotes" %in% rownames(installed.packages()))) {
 remotes::install_github("Neves-P/DAISIErobustness")
 ```
 
+Should you want to install a specific version, the releases and their patch notes can be accessed from [GitHub](https://github.com/Neves-P/DAISIErobustness/releases) and are similarly archived on [zenodo](https://doi.org/10.5281/zenodo.3897237). Additionally, each version can be installed directly from GitHub R by appending a version tag: `remotes::install_github("Neves-P/DAISIErobustness@v2.2.1")`. This may be useful if you are trying to replicate one of the published studies to ensure you are running package versions that match those used for the publications. See [here](placeholder) for more details on versions and software.
+
 ## Running the DAISIErobustness pipeline
-The DAISIErobustness [pipeline](https://github.com/Neves-P/DAISIErobustness/wiki#pipeline) can be run by calling the `run_robustness()` function.
-To do so, a number of options must be selected.
+The DAISIErobustness [pipeline](https://github.com/Neves-P/DAISIErobustness/wiki#pipeline) can be run by calling the main function `run_robustness()`.
+To do so, a number of options must be chosen and passed on as arguments.
 Firstly, one must decide which of the several novel models which fall into two broad categories: geodynamics<sup>1</sup> or traits<sup>2</sup>.
 
 | Category    | Model code                      |
@@ -43,12 +45,13 @@ Firstly, one must decide which of the several novel models which fall into two b
 | Geodynamics | `oceanic_ontogeny_sea_level_iw` |
 | Geodynamics | `oceanic_ontogeny_sea_level_di` |
 
-The codes in mono-spaced font are the available options for the `param_space_name` argument of the `run_robustness()` function. Each of these refers to a specific parameter space. While it is not necessary, a user can inspect these parameter spaces because they are available as non-exported data objects (of type `data.frame`) inside `DAISIErobustness`, and can be accessed thusly: 
+The codes in mono-spaced font are the available options for the `param_space_name` argument of the `run_robustness()` function. Each of these refers to a specific parameter space. While it is not necessary, a user can inspect these parameter spaces since they are available as non-exported data objects (of type `data.frame`) inside `DAISIErobustness`, and can be accessed thusly: 
 ``` r
 oceanic_ontogeny_cs_param_space <- DAISIErobustness::load_param_space(param_space_name = "oceanic_ontogeny_cs")
 View(oceanic_ontogeny_cs_param_space)
 ```
-Each parameter space is made up of a collection of parameter sets, each of which is corresponds to a line in the data frame. Alternatively to looking up the corresponding paramter set on the data frame, each parameter set can be obtained as a named list:
+
+Each parameter space is made up of a collection of parameter sets, each of which corresponds to a line in its data frame. Alternatively to looking up the corresponding paramter set on the data frame, each individual parameter set can be obtained as a named list:
 ``` r
 oceanic_ontogeny_cs_param_space <- DAISIErobustness::load_param_space(
   param_space_name = "oceanic_ontogeny_cs"
@@ -69,11 +72,11 @@ run_robustness(
    param_set = 1,
    replicates = 10,
    save_output = TRUE
-  )
+)
 ```
 
 This code will run the pipeline for the first parameter set in the oceanic ontogeny clade-specific parameter space.
-When `save_output = TRUE`, all the objects generated by the pipeline will be stored in the the session's working directory, into `/results/param_space_name`, `param_space_name` corresponding to parameter spaced given when the function is called. These directories will be created if not present and if write permissions allow.
+When `save_output = TRUE`, all the objects generated by the pipeline will be stored in the the session's working directory, into `/results/param_space_name/`, `param_space_name` corresponding to the parameter space chosen when the function is called. These directories will be created if not present and if write permissions allow.
 If `save_output = FALSE`, then the objects will be returned by the function, allowing them to be saved to an `R` object and handled in an interactive session.
 
 # Appendices
