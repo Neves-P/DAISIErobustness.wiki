@@ -1,6 +1,6 @@
 ## Conditioning on minimum clade size
 
-In order to ensure the generated islands have sufficient data for inference, all simulations are conducted by conditioning the number of independent colonisations to be at least 5. This is achieved by calling the relevant `DAISIE` simulation functions with the argument `cond = 5` 
+In order to ensure the generated islands have sufficient data for inference, all simulations are conducted by conditioning the number of surviving independent clades or singletons to be at least 5. This is achieved by calling the relevant `DAISIE` simulation functions with the argument `cond = 5`. This results in simulations with less independent clades being discarded, which can result in an increase in runtime if immigration rate is low and extinction rate is high.
 
 ## Simulation and likelihood constraints
 
