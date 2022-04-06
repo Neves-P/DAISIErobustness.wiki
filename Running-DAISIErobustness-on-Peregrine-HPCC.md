@@ -6,7 +6,7 @@ For details on how to login to the cluster, please see [here](https://wiki.hpc.r
 
 ## First setup and installation
 If you have never used R on Peregrine, you should first run it interactively and manually install a package, so that your personal R library directory is automatically created. To do so, first login and run the following two lines on your console to start up R.
-```
+```bash
 module load R
 R
 ```
